@@ -1,0 +1,719 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<c2project>
+    <name>New project</name>
+    <description></description>
+    <version>1.0.0.0</version>
+    <author></author>
+    <author-email></author-email>
+    <author-website>http://</author-website>
+    <app-id>com.mycompany.myapp</app-id>
+    <unique-id>2m2oqhlgof90t</unique-id>
+    <saved-with-version>28000</saved-with-version>
+    <used-plugins>
+        <plugin author="Scirra" id="Audio" version="1">Audio</plugin>
+        <plugin author="Scirra" id="Browser" version="1">Browser</plugin>
+        <plugin author="Scirra" id="Sprite" version="1">Sprite</plugin>
+        <plugin author="Scirra" id="Text" version="1">Text</plugin>
+        <plugin author="Scirra" id="Touch" version="1">Touch</plugin>
+        <plugin author="Scirra" id="video" version="1">Video</plugin>
+    </used-plugins>
+    <used-behaviors>
+        <behavior author="Scirra" id="Sin" version="1">Sine</behavior>
+    </used-behaviors>
+    <used-effects />
+    <configurations>
+        <configuration exporter-descname="HTML5" exporter-id="html5" name="HTML5" />
+    </configurations>
+    <window-size>
+        <width>854</width>
+        <height>480</height>
+    </window-size>
+    <pixel-rounding>0</pixel-rounding>
+    <preview-effects>1</preview-effects>
+    <use-loader-layout>0</use-loader-layout>
+    <configuration-settings>
+        <prop name="Clear background">Yes</prop>
+        <prop name="Enable WebGL">On</prop>
+        <prop name="Fullscreen in browser">Letterbox scale</prop>
+        <prop name="Fullscreen scaling">High quality</prop>
+        <prop name="Loader style">Progress bar &amp; logo</prop>
+        <prop name="Orientations">Landscape</prop>
+        <prop name="Pause on unfocus">No</prop>
+        <prop name="Physics engine">Box2D asm.js</prop>
+        <prop name="Preview browser">(default)</prop>
+        <prop name="Sampling">Linear</prop>
+        <prop name="Use high-DPI display">Yes</prop>
+    </configuration-settings>
+    <object-folder>
+        <object-type name="BGSampah" sid="864801071765397">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="806623491215460" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.500728" original-source="D:\Asset Game Pilah Sampah\Asset Game Pilah Sampah\BGSampah2.jpg" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="BGGame" sid="123285531694522">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="129901498223219" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.503226" original-source="D:\Asset Game Pilah Sampah\Asset Game Pilah Sampah\BGGame.PNG" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite" sid="340126166026516">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="7" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="158363286697065" speed="5">
+                    <frame duration="1" hotspotX="0.490909" hotspotY="0.511364" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="TxJudul" sid="560338049153664">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Sine" sid="779302409663979">
+                    <behavior id="Sin" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="491963362705863" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.502326" original-source="D:\Asset Game Pilah Sampah\Asset Game Pilah Sampah\TxJudul.png">
+                        <collision-poly>
+                            <point x="0.219626" y="0.218605" />
+                            <point x="0.5" y="0.0511628" />
+                            <point x="0.761682" y="0.237209" />
+                            <point x="0.915888" y="0.497674" />
+                            <point x="0.915888" y="0.916279" />
+                            <point x="0.5" y="0.930233" />
+                            <point x="0.182243" y="0.818605" />
+                            <point x="0.00934579" y="0.497674" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="TbBelajar" sid="994448839697883">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Sine" sid="277460408587261">
+                    <behavior id="Sin" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="568428339347749" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="D:\Asset Game Pilah Sampah\TbBelajar.png">
+                        <collision-poly>
+                            <point x="0.037037" y="0.0816327" />
+                            <point x="0.5" y="0.0204082" />
+                            <point x="0.958333" y="0.0918367" />
+                            <point x="0.986111" y="0.5" />
+                            <point x="0.949074" y="0.887755" />
+                            <point x="0.5" y="0.938776" />
+                            <point x="0.0416667" y="0.908163" />
+                            <point x="0.00925926" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="TbBermain" sid="660069554438831">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Sine" sid="454435816063328">
+                    <behavior id="Sin" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="704066228587780" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="D:\Asset Game Pilah Sampah\TbBermain.png">
+                        <collision-poly>
+                            <point x="0.037037" y="0.0816327" />
+                            <point x="0.5" y="0.0204082" />
+                            <point x="0.958333" y="0.0918367" />
+                            <point x="0.986111" y="0.5" />
+                            <point x="0.949074" y="0.887755" />
+                            <point x="0.5" y="0.938776" />
+                            <point x="0.0416667" y="0.908163" />
+                            <point x="0.00925926" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="TbUjian" sid="247780632285923">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Sine" sid="175687835740170">
+                    <behavior id="Sin" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="700752426284036" speed="5">
+                    <frame duration="1" hotspotX="0.502304" hotspotY="0.5" original-source="D:\Asset Game Pilah Sampah\TbUjian.png">
+                        <collision-poly>
+                            <point x="0.0368664" y="0.0816327" />
+                            <point x="0.497696" y="0.0204082" />
+                            <point x="0.953917" y="0.102041" />
+                            <point x="0.981567" y="0.5" />
+                            <point x="0.949309" y="0.887755" />
+                            <point x="0.497696" y="0.938776" />
+                            <point x="0.046083" y="0.897959" />
+                            <point x="0.00921659" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="TxTombol" sid="393781057188049">
+            <plugin id="Text" />
+            <behaviors>
+                <behavior-type name="Sine" sid="345074642064499">
+                    <behavior id="Sin" />
+                </behavior-type>
+            </behaviors>
+        </object-type>
+        <object-type name="MateriOrganik" sid="900701920888745">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="837402109245078" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="D:\Asset Game Pilah Sampah\MateriOrganik.PNG" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="TbHome" sid="996133344050796">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="988214585040285" speed="5">
+                    <frame duration="1" hotspotX="0.505263" hotspotY="0.5" original-source="D:\Asset Game Pilah Sampah\Asset Game Pilah Sampah\TbHome.png">
+                        <collision-poly>
+                            <point x="0.0842105" y="0.0816327" />
+                            <point x="0.494737" y="0.0204082" />
+                            <point x="0.894737" y="0.102041" />
+                            <point x="0.957895" y="0.5" />
+                            <point x="0.884211" y="0.887755" />
+                            <point x="0.494737" y="0.938776" />
+                            <point x="0.105263" y="0.897959" />
+                            <point x="0.0210526" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="TbExit" sid="459121864504457">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="219933634235516" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="D:\Asset Game Pilah Sampah\TbExit.png">
+                        <collision-poly>
+                            <point x="0.0851064" y="0.0816327" />
+                            <point x="0.5" y="0.0204082" />
+                            <point x="0.904255" y="0.0918367" />
+                            <point x="0.968085" y="0.5" />
+                            <point x="0.882979" y="0.887755" />
+                            <point x="0.5" y="0.938776" />
+                            <point x="0.106383" y="0.897959" />
+                            <point x="0.0212766" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Touch" sid="794877623741156">
+            <plugin id="Touch" />
+        </object-type>
+        <object-type name="Browser" sid="804329112453688">
+            <plugin id="Browser" />
+        </object-type>
+        <object-type name="MateriOrganik2" sid="970547314828913">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="227880624558306" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="D:\Asset Game Pilah Sampah\MateriOrganik.PNG" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="TbExit2" sid="583374371826252">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="248788990657709" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="D:\Asset Game Pilah Sampah\TbExit.png">
+                        <collision-poly>
+                            <point x="0.076087" y="0.0729167" />
+                            <point x="0.5" y="0.0104167" />
+                            <point x="0.913043" y="0.0833333" />
+                            <point x="0.978261" y="0.5" />
+                            <point x="0.891304" y="0.895833" />
+                            <point x="0.5" y="0.947917" />
+                            <point x="0.0978261" y="0.90625" />
+                            <point x="0.0108696" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="TbHome2" sid="893847355583158">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="377593109943660" speed="5">
+                    <frame duration="1" hotspotX="0.505376" hotspotY="0.5" original-source="D:\Asset Game Pilah Sampah\Asset Game Pilah Sampah\TbHome.png">
+                        <collision-poly>
+                            <point x="0.0752688" y="0.0729167" />
+                            <point x="0.494624" y="0.0104167" />
+                            <point x="0.903226" y="0.09375" />
+                            <point x="0.967742" y="0.5" />
+                            <point x="0.892473" y="0.895833" />
+                            <point x="0.494624" y="0.947917" />
+                            <point x="0.0967742" y="0.90625" />
+                            <point x="0.0107527" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="BGHome" sid="584806533066267">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="900028823179066" speed="5">
+                    <frame duration="1" hotspotX="0.501089" hotspotY="0.501901" original-source="D:\Asset Game Pilah Sampah\Asset Game Pilah Sampah\BGHome2.PNG" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="BGUjian" sid="791325913009195">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="550416280292113" speed="5">
+                    <frame duration="1" hotspotX="0.500873" hotspotY="0.501484" original-source="D:\Asset Game Pilah Sampah\Aset Ujian\BGUjian.PNG" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Audio" sid="905104995760947">
+            <plugin id="Audio" />
+        </object-type>
+        <object-type name="Video" sid="101441191086320">
+            <plugin id="video" />
+        </object-type>
+        <object-type name="TbPlayVid" sid="228494312383859">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="993866578774363" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="D:\Asset Game Pilah Sampah\TbPlayVid.png">
+                        <collision-poly>
+                            <point x="0.0208333" y="0.0208333" />
+                            <point x="0.5" y="0" />
+                            <point x="0.979167" y="0.0208333" />
+                            <point x="1" y="0.5" />
+                            <point x="0.979167" y="0.979167" />
+                            <point x="0.5" y="1" />
+                            <point x="0.0208333" y="0.979167" />
+                            <point x="0" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="TbPauseVid" sid="335089197570516">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="339549958201452" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="D:\Asset Game Pilah Sampah\TbPauseVid.png">
+                        <collision-poly>
+                            <point x="0.0208333" y="0.0208333" />
+                            <point x="0.5" y="0" />
+                            <point x="0.979167" y="0.0208333" />
+                            <point x="1" y="0.5" />
+                            <point x="0.979167" y="0.979167" />
+                            <point x="0.5" y="1" />
+                            <point x="0.0208333" y="0.979167" />
+                            <point x="0" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Soal" sid="616209004463055">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="196689685762343" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.501618" original-source="D:\Asset Game Pilah Sampah\Aset Ujian\Soal 1.PNG" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Soal2" sid="177149211172999">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="304879208825294" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.501618" original-source="D:\Asset Game Pilah Sampah\Aset Ujian\Soal 1.PNG" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Soal3" sid="629365563511764">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="190854396396331" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="D:\Asset Game Pilah Sampah\Aset Ujian\Soal 2.PNG" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Soal4" sid="650066014363306">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="867990775937505" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.501618" original-source="D:\Asset Game Pilah Sampah\Aset Ujian\Soal 3.PNG" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Soal5" sid="749888406118023">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="167932514181366" speed="5">
+                    <frame duration="1" hotspotX="0.500795" hotspotY="0.501618" original-source="D:\Asset Game Pilah Sampah\Aset Ujian\Soal 4.PNG" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="E" sid="324044287452479">
+            <plugin id="Text" />
+        </object-type>
+        <object-type name="B" sid="920516254911350">
+            <plugin id="Text" />
+        </object-type>
+        <object-type name="C" sid="424584303796247">
+            <plugin id="Text" />
+        </object-type>
+        <object-type name="D" sid="918594767497014">
+            <plugin id="Text" />
+        </object-type>
+        <object-type name="Text" sid="399348979138494">
+            <plugin id="Text" />
+        </object-type>
+        <object-type name="Text2" sid="204520101494665">
+            <plugin id="Text" />
+        </object-type>
+        <object-type name="TEKS" sid="419261418689372">
+            <plugin id="Text" />
+        </object-type>
+        <object-type name="Soal7" sid="356555584485435">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="631193242373360" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.501618" original-source="D:\Asset Game Pilah Sampah\Aset Ujian\Soal 5.PNG" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Soal8" sid="106355322542648">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="939762928771020" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.501618" original-source="D:\Asset Game Pilah Sampah\Aset Ujian\Soal 5.PNG" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite2" sid="179650012588657">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="259034222174470" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="1A" sid="498977674680036">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="101983151910310" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="1B" sid="477468753944503">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="298282810451265" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="1C" sid="329743529977282">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="880022196909227" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="1D" sid="942817921455595">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="846617584289172" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="1E" sid="557949148126537">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="674441577488347" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="2A" sid="344592585313340">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="635314415121029" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="2B" sid="135664391702818">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="796899433854926" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="2C" sid="943203053622517">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="173365450132229" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="2D" sid="695392093493563">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="324356407515188" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="2E" sid="470056372509789">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="456402526225407" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="3A" sid="693230108155366">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="887282758989226" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="3B" sid="148471213255217">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="915165572454764" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="3C" sid="500450289284564">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="638686554794082" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite3" sid="276923910832147">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="743903215046648" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite4" sid="929783486165715">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="912066212959826" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite5" sid="264726433376753">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="318779329670191" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="3D" sid="751128010061979">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="139686241978893" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="3E" sid="636290939465107">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="319231510463645" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="4A" sid="734279385063985">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="998336903086966" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="4B" sid="526252974265562">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="908807232439224" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="4C" sid="739371903242386">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="113473504939017" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="4D" sid="384323772745781">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="322006285509507" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="4E" sid="144551940057732">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="655777142851518" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="5A" sid="554327523781991">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="452220941263143" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="5B" sid="353657148679870">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="669825717311595" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="5C" sid="712889674215994">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="408172987380045" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="5D" sid="919159068124117">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="205749804135764" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="5E" sid="612900204199936">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="843819252737291" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="TxSkor" sid="849549564326654">
+            <plugin id="Text" />
+        </object-type>
+        <object-type name="TotalSkor" sid="492576244325656">
+            <plugin id="Text" />
+        </object-type>
+    </object-folder>
+    <families />
+    <layout-folder>
+        <layout>Menu.xml</layout>
+        <layout>Materi1.xml</layout>
+        <layout>Game.xml</layout>
+        <layout>Ujian.xml</layout>
+        <layout>Soal1.xml</layout>
+        <layout>Soal2.xml</layout>
+        <layout>Soal3.xml</layout>
+        <layout>Soal4.xml</layout>
+        <layout>Soal5.xml</layout>
+        <layout>Skor_Ujian.xml</layout>
+    </layout-folder>
+    <event-folder>
+        <event-sheet>Menu_Es.xml</event-sheet>
+        <event-sheet>Materi1_ES.xml</event-sheet>
+        <event-sheet>Game_ES.xml</event-sheet>
+        <event-sheet>Ujian_ES.xml</event-sheet>
+        <event-sheet>Soal1_ES.xml</event-sheet>
+        <event-sheet>Soal2_ES.xml</event-sheet>
+        <event-sheet>Soal3_ES.xml</event-sheet>
+        <event-sheet>Soal4_ES.xml</event-sheet>
+        <event-sheet>Soal5_ES.xml</event-sheet>
+        <event-sheet>Skor_Ujian_ES.xml</event-sheet>
+    </event-folder>
+    <global-instances>
+        <global-instance type="Touch" uid="13">
+            <properties>
+                <use-mouse-input>Yes</use-mouse-input>
+            </properties>
+        </global-instance>
+        <global-instance type="Browser" uid="14" />
+        <global-instance type="Audio" uid="23">
+            <properties>
+                <timescale-audio>Off</timescale-audio>
+                <saveload>All</saveload>
+                <play-in-background>No</play-in-background>
+                <positioned-audio></positioned-audio>
+                <panning-model>HRTF</panning-model>
+                <distance-model>Inverse</distance-model>
+                <listener-z-height>600</listener-z-height>
+                <reference-distance>600</reference-distance>
+                <maximum-distance>10000</maximum-distance>
+                <roll-off-factor>1</roll-off-factor>
+            </properties>
+        </global-instance>
+    </global-instances>
+    <sounds-folder>
+        <file name="click.m4a" />
+        <file name="click.ogg" />
+    </sounds-folder>
+    <music-folder />
+    <files-folder>
+        <file-folder name="Icons">
+            <file name="icon-16.png" />
+            <file name="icon-32.png" />
+            <file name="icon-114.png" />
+            <file name="icon-128.png" />
+            <file name="icon-256.png" />
+            <file name="loading-logo.png" />
+        </file-folder>
+        <file name="Videonya.webm" />
+    </files-folder>
+</c2project>

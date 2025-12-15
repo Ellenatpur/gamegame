@@ -1,0 +1,151 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<c2eventsheet>
+    <!--All the 'name' attributes are ignored by Construct 2 - they are there for readability only.-->
+    <name>Menu_Es</name>
+    <events>
+        <variable constant="0" name="timerOpening" sid="310800167169601" static="0" type="number">0</variable>
+        <event-block sid="231428773373104">
+            <conditions>
+                <condition id="-2" name="On start of layout" sid="197135325444299" type="System" />
+            </conditions>
+            <actions>
+                <action id="-4" name="Set layer visible" sid="891272770298515" type="System">
+                    <param id="0" name="Layer">&quot;Opening&quot;</param>
+                    <param id="1" name="Visibility">1</param>
+                </action>
+                <action id="-4" name="Set layer visible" sid="325842244910211" type="System">
+                    <param id="0" name="Layer">&quot;ObjMenu&quot;</param>
+                    <param id="1" name="Visibility">0</param>
+                </action>
+                <action id="-4" name="Set layer visible" sid="437783798380409" type="System">
+                    <param id="0" name="Layer">&quot;BGMenu&quot;</param>
+                    <param id="1" name="Visibility">0</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="560863449677066">
+            <conditions>
+                <condition id="-6" name="Every X seconds" sid="520763037040360" type="System">
+                    <param id="0" name="Interval (seconds)">1.0</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-10" name="Add to" sid="671283291437727" type="System">
+                    <param id="0" name="Variable">timerOpening</param>
+                    <param id="1" name="Value">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="110270448929409">
+            <conditions>
+                <condition id="-14" name="Compare variable" sid="643716160488937" type="System">
+                    <param id="0" name="Variable">timerOpening</param>
+                    <param id="1" name="Comparison">5</param>
+                    <param id="2" name="Value">2</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-4" name="Set layer visible" sid="787915486042900" type="System">
+                    <param id="0" name="Layer">&quot;Opening&quot;</param>
+                    <param id="1" name="Visibility">0</param>
+                </action>
+                <action id="-4" name="Set layer visible" sid="725367159754155" type="System">
+                    <param id="0" name="Layer">&quot;ObjMenu&quot;</param>
+                    <param id="1" name="Visibility">1</param>
+                </action>
+                <action id="-4" name="Set layer visible" sid="539642171213501" type="System">
+                    <param id="0" name="Layer">&quot;BGMenu&quot;</param>
+                    <param id="1" name="Visibility">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="441356219090829">
+            <conditions>
+                <condition id="17" name="On tap object" sid="884892539890561" type="Touch">
+                    <param id="0" name="Object">TbBelajar</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-2" name="Go to layout" sid="206520843506816" type="System">
+                    <param id="0" name="Layout">Materi1</param>
+                </action>
+                <action id="0" name="Play" sid="195687812554313" type="Audio">
+                    <param id="0" name="Audio file">click</param>
+                    <param id="2" name="Loop">0</param>
+                    <param id="3" name="Volume">0</param>
+                    <param id="1" name="Tag (optional)">&quot;&quot;</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="810686670625121">
+            <conditions>
+                <condition id="17" name="On tap object" sid="601915841521647" type="Touch">
+                    <param id="0" name="Object">TbBermain</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-2" name="Go to layout" sid="390263386588874" type="System">
+                    <param id="0" name="Layout">Game</param>
+                </action>
+                <action id="0" name="Play" sid="220418723814059" type="Audio">
+                    <param id="0" name="Audio file">click</param>
+                    <param id="2" name="Loop">0</param>
+                    <param id="3" name="Volume">0</param>
+                    <param id="1" name="Tag (optional)">&quot;&quot;</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="873925392544255">
+            <conditions>
+                <condition id="17" name="On tap object" sid="815324407759347" type="Touch">
+                    <param id="0" name="Object">TbUjian</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-2" name="Go to layout" sid="737447238430445" type="System">
+                    <param id="0" name="Layout">Ujian</param>
+                </action>
+                <action id="0" name="Play" sid="481577060534268" type="Audio">
+                    <param id="0" name="Audio file">click</param>
+                    <param id="2" name="Loop">0</param>
+                    <param id="3" name="Volume">0</param>
+                    <param id="1" name="Tag (optional)">&quot;&quot;</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="727712878152734">
+            <conditions>
+                <condition id="17" name="On tap object" sid="908538287734146" type="Touch">
+                    <param id="0" name="Object">TbHome2</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-2" name="Go to layout" sid="382897486645249" type="System">
+                    <param id="0" name="Layout">Menu</param>
+                </action>
+                <action id="0" name="Play" sid="103875021096385" type="Audio">
+                    <param id="0" name="Audio file">click</param>
+                    <param id="2" name="Loop">0</param>
+                    <param id="3" name="Volume">0</param>
+                    <param id="1" name="Tag (optional)">&quot;&quot;</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="919582688538890">
+            <conditions>
+                <condition id="17" name="On tap object" sid="257531284107803" type="Touch">
+                    <param id="0" name="Object">TbExit2</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="1" name="Close" sid="542775270636040" type="Browser" />
+                <action id="0" name="Play" sid="477497863354561" type="Audio">
+                    <param id="0" name="Audio file">click</param>
+                    <param id="2" name="Loop">0</param>
+                    <param id="3" name="Volume">0</param>
+                    <param id="1" name="Tag (optional)">&quot;&quot;</param>
+                </action>
+            </actions>
+        </event-block>
+    </events>
+</c2eventsheet>

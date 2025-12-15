@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<c2uistate>
+    <!--This is a UI state file - its content describes the user interface settings when the project was last open.
+It is entirely optional and the project will load without it.  If you are placing the project under source control,
+you probably do not want to add any .uistate.xml files to the repository.-->
+    <configurations>
+        <active>
+            <configuration name="HTML5" />
+        </active>
+        <display name="HTML5" />
+    </configurations>
+    <open-tabs>
+        <layout active="1" order="5">Menu</layout>
+        <layout order="2">Materi1</layout>
+        <layout order="3">Game</layout>
+        <layout order="6">Ujian</layout>
+        <layout order="8">Soal1</layout>
+        <layout order="9">Soal2</layout>
+        <layout order="10">Soal3</layout>
+        <layout order="11">Soal4</layout>
+        <layout order="12">Soal5</layout>
+        <layout order="13">Skor_Ujian</layout>
+        <event-sheet order="0">Menu_Es</event-sheet>
+        <event-sheet order="1">Materi1_ES</event-sheet>
+        <event-sheet order="4">Game_ES</event-sheet>
+        <event-sheet order="7">Ujian_ES</event-sheet>
+    </open-tabs>
+    <properties>
+        <property expanded="1" name="About" />
+        <property expanded="1" name="Project settings" />
+        <property expanded="0" name="Window Size" />
+        <property expanded="1" name="Configuration Settings" />
+    </properties>
+    <families-expanded root="1" />
+    <folders-expanded>
+        <folder expanded="1" path="object-folder/" />
+        <folder expanded="1" path="layout-folder/" />
+        <folder expanded="1" path="event-folder/" />
+        <folder expanded="1" path="file-folder/" />
+        <folder expanded="1" path="sound-folder/" />
+        <folder expanded="1" path="music-folder/" />
+        <folder expanded="0" path="file-folder/Icons/" />
+        <folder expanded="1" path="animation-folder/BGSampah/" />
+        <folder expanded="1" path="animation-folder/BGGame/" />
+        <folder expanded="1" path="animation-folder/Sprite/" />
+        <folder expanded="1" path="animation-folder/TxJudul/" />
+        <folder expanded="1" path="animation-folder/TbBelajar/" />
+        <folder expanded="1" path="animation-folder/TbBermain/" />
+        <folder expanded="1" path="animation-folder/TbUjian/" />
+        <folder expanded="1" path="animation-folder/MateriOrganik/" />
+        <folder expanded="1" path="animation-folder/TbHome/" />
+        <folder expanded="1" path="animation-folder/TbExit/" />
+        <folder expanded="1" path="animation-folder/MateriOrganik2/" />
+        <folder expanded="1" path="animation-folder/TbExit2/" />
+        <folder expanded="1" path="animation-folder/TbHome2/" />
+        <folder expanded="1" path="animation-folder/BGHome/" />
+        <folder expanded="1" path="animation-folder/BGUjian/" />
+        <folder expanded="1" path="animation-folder/TbPlayVid/" />
+        <folder expanded="1" path="animation-folder/TbPauseVid/" />
+        <folder expanded="1" path="animation-folder/Soal/" />
+        <folder expanded="1" path="animation-folder/Soal2/" />
+        <folder expanded="1" path="animation-folder/Soal3/" />
+        <folder expanded="1" path="animation-folder/Soal4/" />
+        <folder expanded="1" path="animation-folder/Soal5/" />
+        <folder expanded="1" path="animation-folder/Soal7/" />
+        <folder expanded="1" path="animation-folder/Soal8/" />
+        <folder expanded="1" path="animation-folder/Sprite2/" />
+        <folder expanded="1" path="animation-folder/1A/" />
+        <folder expanded="1" path="animation-folder/1B/" />
+        <folder expanded="1" path="animation-folder/1C/" />
+        <folder expanded="1" path="animation-folder/1D/" />
+        <folder expanded="1" path="animation-folder/1E/" />
+        <folder expanded="1" path="animation-folder/2A/" />
+        <folder expanded="1" path="animation-folder/2B/" />
+        <folder expanded="1" path="animation-folder/2C/" />
+        <folder expanded="1" path="animation-folder/2D/" />
+        <folder expanded="1" path="animation-folder/2E/" />
+        <folder expanded="1" path="animation-folder/3A/" />
+        <folder expanded="1" path="animation-folder/3B/" />
+        <folder expanded="1" path="animation-folder/3C/" />
+        <folder expanded="1" path="animation-folder/Sprite3/" />
+        <folder expanded="1" path="animation-folder/Sprite4/" />
+        <folder expanded="1" path="animation-folder/Sprite5/" />
+        <folder expanded="1" path="animation-folder/3D/" />
+        <folder expanded="1" path="animation-folder/3E/" />
+        <folder expanded="1" path="animation-folder/4A/" />
+        <folder expanded="1" path="animation-folder/4B/" />
+        <folder expanded="1" path="animation-folder/4C/" />
+        <folder expanded="1" path="animation-folder/4D/" />
+        <folder expanded="1" path="animation-folder/4E/" />
+        <folder expanded="1" path="animation-folder/5A/" />
+        <folder expanded="1" path="animation-folder/5B/" />
+        <folder expanded="1" path="animation-folder/5C/" />
+        <folder expanded="1" path="animation-folder/5D/" />
+        <folder expanded="1" path="animation-folder/5E/" />
+    </folders-expanded>
+</c2uistate>

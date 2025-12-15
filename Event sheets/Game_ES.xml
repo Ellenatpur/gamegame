@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<c2eventsheet>
+    <!--All the 'name' attributes are ignored by Construct 2 - they are there for readability only.-->
+    <name>Game_ES</name>
+    <events>
+        <event-block sid="679994023494987">
+            <conditions>
+                <condition id="17" name="On tap object" sid="328259436349335" type="Touch">
+                    <param id="0" name="Object">TbHome2</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-2" name="Go to layout" sid="263907151916302" type="System">
+                    <param id="0" name="Layout">Menu</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="276858221892650">
+            <conditions>
+                <condition id="17" name="On tap object" sid="923998634946454" type="Touch">
+                    <param id="0" name="Object">TbExit2</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="1" name="Close" sid="622701748759095" type="Browser" />
+            </actions>
+        </event-block>
+    </events>
+</c2eventsheet>

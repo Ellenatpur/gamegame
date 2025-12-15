@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<c2eventsheet>
+    <!--All the 'name' attributes are ignored by Construct 2 - they are there for readability only.-->
+    <name>Materi1_ES</name>
+    <events>
+        <event-block sid="872069135565304">
+            <conditions>
+                <condition id="17" name="On tap object" sid="418794059370131" type="Touch">
+                    <param id="0" name="Object">TbHome2</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-2" name="Go to layout" sid="251993657124114" type="System">
+                    <param id="0" name="Layout">Menu</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="945017209179974">
+            <conditions>
+                <condition id="17" name="On tap object" sid="818702843265994" type="Touch">
+                    <param id="0" name="Object">TbExit2</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="1" name="Close" sid="460545053091213" type="Browser" />
+            </actions>
+        </event-block>
+        <event-block sid="835980639627853">
+            <conditions>
+                <condition id="17" name="On tap object" sid="867456576452689" type="Touch">
+                    <param id="0" name="Object">TbPlayVid</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="6" name="Play" sid="959448922950783" type="Video" />
+            </actions>
+        </event-block>
+        <event-block sid="654655065217225">
+            <conditions>
+                <condition id="17" name="On tap object" sid="403571776331006" type="Touch">
+                    <param id="0" name="Object">TbPauseVid</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="5" name="Pause" sid="300138914552702" type="Video" />
+            </actions>
+        </event-block>
+    </events>
+</c2eventsheet>
